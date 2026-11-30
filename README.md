@@ -37,7 +37,7 @@ Each challenge has its own folder containing:
 
 ## Disclaimer
 
-Write-ups here document walkthroughs for retired or concluded CyLab Academy challenges for learning purposes only, following platform guidelines. Apply these concepts solely in authorized lab environments or on systems where you have explicit written permission to test.
+These write-ups are shared for educational purposes only. I only publish solutions for challenges from events that have ended or retired challenges, in line with each platform's rules. Please don't use anything here against systems you don't have permission to test.
 
 ## Contact
 
